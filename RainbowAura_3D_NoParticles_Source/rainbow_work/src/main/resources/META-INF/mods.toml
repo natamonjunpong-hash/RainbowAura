@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="rainbowaura"
+version="1.0.0"
+displayName="Rainbow Aura"
+authors="RainbowAura"
+description='''
+Rainbow Aura VFX with a toggleable aura and a burst skill.
+'''
+
+[[dependencies.rainbowaura]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.rainbowaura]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"
