@@ -2,7 +2,7 @@ package com.example.rainbowaura;
 
 import net.minecraft.resources.ResourceLocation;
 import net.minecraftforge.network.NetworkRegistry;
-import net.minecraftforge.network.SimpleChannel;
+import net.minecraftforge.network.simple.SimpleChannel;
 
 public final class NetworkHandler {
     private static final String VERSION = "1";
